@@ -1,2 +1,12 @@
-# Auto detect text files and perform LF normalization
+# Normalize text files.
 * text=auto
+# Keep Jupyter notebooks readable in GitHub without CRLF churn.
+*.ipynb text eol=lf
+*.sql text eol=lf
+*.md text eol=lf
+# Binary artifacts
+*.pdf binary
+*.pbix binary
+*.pkl binary
+*.xls binary
+*.xlsx binary

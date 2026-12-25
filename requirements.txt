@@ -1,0 +1,10 @@
+# Shared baseline for common data science notebooks.
+# Notebook-specific tools (e.g. pyspark) may require separate installation.
+jupyterlab
+ipykernel
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
