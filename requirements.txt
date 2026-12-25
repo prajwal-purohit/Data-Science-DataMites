@@ -1,0 +1,10 @@
+# Common dependencies for Python data science notebooks.
+# Individual notebooks may need additional packages or older versions.
+jupyterlab
+ipykernel
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn

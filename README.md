@@ -1,296 +1,110 @@
-# 📊 Certified Data Science (CDS)  |  DataMites  
+# Data Science & Machine Learning | DataMites Learning Portfolio
 
-A comprehensive collection of **Data Science, Machine Learning, Python, Statistics, SQL, Big Data, and Business Intelligence** learning materials, practice programs, notebooks, and projects.
+**A hands-on learning portfolio covering Python, statistics, SQL, big data, business intelligence and machine learning.**
 
-This repository is designed to document my learning journey and provide a structured reference for developing practical skills in **Data Science and Machine Learning**.
+This repository documents my practical work while studying data science through DataMites. It brings together Jupyter notebooks, SQL exercises, example datasets, Power BI files and machine-learning experiments. My focus is on **data exploration, preparation, statistical reasoning and model development**—with reproducible code and a clear learning trail.
 
----
+> **Repository type:** Learning and practice portfolio, not a production-ready software package. Some files are course notes or exercises; individual notebooks may need their local datasets or additional dependencies to run.
 
-## 🚀 Topics Covered
+## At a glance
 
-### 🧠 Data Science Foundations
+- **Programming & data analysis:** Python, NumPy, pandas, Matplotlib and seaborn.
+- **Statistics:** Descriptive statistics, distributions and foundational statistical analysis.
+- **Machine learning:** Feature engineering, preprocessing, linear and logistic regression, SVM, decision trees, random forests and K-means.
+- **Data tools:** MySQL, PySpark, Spark MLlib, Power BI and Git.
 
-* Introduction to Data Science
-* Big Data vs Data Science
-* Data Science vs AI & Machine Learning
-* Data Science vs Analytics
-* Data Science Project Workflow
-* Business Use Cases
-* Data Preparation
-* Machine Learning Model Building
-* Prediction and Business Value
-* Descriptive, Diagnostic, Predictive & Prescriptive Analytics
+## Explore the repository
 
-### 🐍 Python
+| Learning area | What's inside |
+| --- | --- |
+| [01 · Python](https://github.com/prajwal-purohit/Data-Science-DataMites/tree/docs/professional-repository-refresh/1.%20Python) | Python fundamentals, functions, classes and practice notebooks. |
+| [02 · Statistics](https://github.com/prajwal-purohit/Data-Science-DataMites/tree/docs/professional-repository-refresh/2.%20Staticstics) | Statistical concepts, analysis notebooks and reference notes. |
+| [03 · Git & GitHub](https://github.com/prajwal-purohit/Data-Science-DataMites/tree/docs/professional-repository-refresh/3.%20Git) | Version control commands, exercises and notes. |
+| [04 · MySQL](https://github.com/prajwal-purohit/Data-Science-DataMites/tree/docs/professional-repository-refresh/4.%20MySQL) | SQL lessons, queries, assignments and sample datasets. |
+| [05 · Big Data & PySpark](https://github.com/prajwal-purohit/Data-Science-DataMites/tree/docs/professional-repository-refresh/5.%20BigData%20Foundation) | Spark, RDDs and MLlib learning exercises. |
+| [06 · Power BI](https://github.com/prajwal-purohit/Data-Science-DataMites/tree/docs/professional-repository-refresh/6.%20PowerBI) | Power BI reports and data-cleaning examples. |
+| [07 · Machine Learning: Associate](https://github.com/prajwal-purohit/Data-Science-DataMites/tree/docs/professional-repository-refresh/7.%20Machine%20Learning%20Associate) | Introductory machine-learning notebooks and Titanic dataset. |
+| [08 · Machine Learning: Expert](https://github.com/prajwal-purohit/Data-Science-DataMites/tree/docs/professional-repository-refresh/8.%20Machine%20Learning%20Expert) | Feature engineering, preprocessing, regression, classification, ensembles and clustering. |
+| [09 · Practice projects](https://github.com/prajwal-purohit/Data-Science-DataMites/tree/docs/professional-repository-refresh/Projects) | Linear and logistic regression notebooks with accompanying datasets. |
 
-* Python Basics
-* Variables & Data Types
-* Operators
-* Conditional Statements
-* Loops
-* Lists, Tuples, Sets & Dictionaries
-* Functions
-* Lambda Functions
-* `map()`, `filter()` & `reduce()`
+**Start here if you're reviewing my work:**
 
-### 📈 Statistics & EDA
+1. [Regression practice](Projects/Linear-Regression.ipynb) — an applied linear-regression notebook.
+2. [Classification practice](Projects/Logistic-Regression.ipynb) — a logistic-regression notebook.
+3. [Feature engineering](8.%20Machine%20Learning%20Expert/DS1_FeatureEngineeringMLE.ipynb) — feature preparation and transformation exercises.
+4. [Preprocessing](8.%20Machine%20Learning%20Expert/DS2_Preprocessing_pickle.ipynb) — preprocessing and serialization practice.
+5. [Random forest](8.%20Machine%20Learning%20Expert/DS6_RandomForest_Tree.ipynb) — tree-based modeling exercises.
+6. [SQL assignments](4.%20MySQL/Assignments/Assignment-Solutions.sql) — practice queries and solutions.
+7. [PySpark / MLlib](5.%20BigData%20Foundation/Notes/New_ML_Model_Regression_using_MLlib.ipynb) — distributed ML exercises.
 
-* Descriptive & Inferential Statistics
-* Sampling Techniques
-* Mean, Median & Mode
-* Variance & Standard Deviation
-* Histograms & Distributions
-* Normal Distribution
-* Z-Score
-* Central Limit Theorem
-* Outlier Detection
-* Skewness & Kurtosis
-* Covariance & Correlation
-* Hypothesis Testing
-* T-Tests & ANOVA
+## Learning workflow
 
-### 🤖 Machine Learning
+My notebooks generally follow a practical progression:
 
-* Supervised & Unsupervised Learning
-* Regression
-* Classification
-* Clustering
-* Linear Regression
-* Logistic Regression
-* K-Means Clustering
-* K-Nearest Neighbors
-* Support Vector Machines
-* Decision Trees
-* Random Forest
-* Bagging
-* Naive Bayes
-* Gradient Boosting
-* XGBoost
-* Principal Component Analysis (PCA)
+**Understand the problem → inspect data → clean and preprocess → explore patterns → select features → build and evaluate models → interpret results.**
 
-### 🔬 Advanced Data Science
+These are learning artifacts, so the exact steps and level of completion differ by notebook. The linked notebooks demonstrate individual concepts, rather than claiming one uniform end-to-end pipeline for every exercise.
 
-* Time Series Analysis
-* ARIMA
-* Sentiment Analysis
-* Natural Language Processing
-* Regular Expressions
-* Machine Learning Deployment with Flask
-* AWS & Azure for Data Science
-* Artificial Neural Networks
-* Convolutional Neural Networks
-
-### 🗄️ SQL & Databases
-
-* Database Fundamentals
-* MySQL
-* SQL Commands
-* Data Types & Constraints
-* CRUD Operations
-* Joins
-* Window Functions
-* Subqueries
-* Grouping & Aggregation
-* MongoDB
-* NoSQL & Document Databases
-
-### 🔧 Git & GitHub
-
-* Version Control
-* Git Fundamentals
-* Repository Management
-* Commits
-* Pull, Fetch & Push
-* Branching & Merging
-* Reset & Revert
-* GitHub Collaboration
-
-### ⚡ Big Data
-
-* Big Data Fundamentals
-* Five Vs of Big Data
-* Hadoop
-* HDFS
-* MapReduce
-* PySpark
-* RDDs
-* Spark SQL
-* Hadoop Hive
-
-### 📊 Business Intelligence
-
-#### Tableau
-
-* Data Visualization
-* Charts & Graphs
-* Dashboards
-* Filters
-* Calculated Fields
-* Table Calculations
-* Hierarchies
-
-#### Power BI
-
-* Power BI Fundamentals
-* Visualizations
-* Dashboards
-* Data Cleaning
-* DAX
-* Power Query
-* Data Transformation
-* Data Modeling
-
----
-
-## 🛠️ Technologies & Tools
-
-| Category           | Technologies               |
-| ------------------ | -------------------------- |
-| Programming        | Python                     |
-| Data Analysis      | NumPy, Pandas              |
-| Visualization      | Matplotlib, Seaborn        |
-| Machine Learning   | Scikit-learn               |
-| Deep Learning      | Neural Networks, CNN       |
-| Databases          | MySQL, MongoDB             |
-| Big Data           | Hadoop, PySpark, Spark SQL |
-| Deployment         | Flask                      |
-| Cloud              | AWS, Azure                 |
-| BI & Visualization | Tableau, Power BI          |
-| Version Control    | Git, GitHub                |
-| Data Analysis      | Microsoft Excel            |
-
----
-
-## 📁 Repository Structure
+## Directory guide
 
 ```text
-Data-Science/
-│
-├── Python/
-├── Statistics/
-├── Data-Analysis/
-├── Machine-Learning/
-│   ├── Linear-Regression/
-│   ├── Logistic-Regression/
-│   ├── K-Means/
-│   ├── KNN/
-│   ├── SVM/
-│   ├── Decision-Tree/
-│   ├── Random-Forest/
-│   ├── Naive-Bayes/
-│   └── XGBoost/
-│
-├── Deep-Learning/
-├── NLP/
-├── SQL/
-├── MongoDB/
-├── Big-Data/
-├── PySpark/
-├── Tableau/
-├── Power-BI/
-├── Git-GitHub/
-└── Projects/
+Data-Science-DataMites/
+├── 1. Python/                       # Python notebooks and exercises
+├── 2. Staticstics/                  # Statistics notebooks and reference material
+├── 3. Git/                          # Git commands and learning notes
+├── 4. MySQL/                        # SQL scripts, assignments and datasets
+├── 5. BigData Foundation/           # PySpark and MLlib notebooks
+├── 6. PowerBI/                      # Power BI reports and sample spreadsheets
+├── 7. Machine Learning Associate/  # Foundational ML exercises
+├── 8. Machine Learning Expert/     # Advanced ML practice notebooks
+├── Projects/                        # Regression practice projects
+├── docs/                            # Repository navigation and usage guidance
+├── .gitignore
+├── .gitattributes
+└── README.md
 ```
 
----
+> Existing course directories and file names are retained to avoid breaking notebook references. The historical `Staticstics` folder spelling is unchanged for that reason.
 
-## 🎯 Objectives
+## Run the notebooks locally
 
-* Build a strong foundation in Data Science.
-* Develop practical Python and data analysis skills.
-* Understand and implement Machine Learning algorithms.
-* Work with databases and large-scale datasets.
-* Develop data visualization and Business Intelligence skills.
-* Learn Machine Learning deployment concepts.
-* Build practical Data Science projects.
-
----
-
-## 📚 Learning Approach
-
-This repository follows a progressive learning path:
-
-**Python → Statistics → Data Analysis → Machine Learning → Advanced Data Science → Databases → Big Data → Business Intelligence**
-
-The goal is to combine theoretical concepts with hands-on implementation and projects.
-
----
-
-## 💻 Getting Started
-
-Clone the repository:
+**Requirements:** Python 3 and JupyterLab or Jupyter Notebook. Python packages vary by notebook; Power BI and SQL files require their respective applications.
 
 ```bash
-git clone https://github.com/<your-username>/<repository-name>.git
+git clone https://github.com/prajwal-purohit/Data-Science-DataMites.git
+cd Data-Science-DataMites
+python -m venv .venv
 ```
 
-Navigate into the project:
+Activate the environment:
+
+- **Windows (PowerShell):** `.venv\Scripts\Activate.ps1`
+- **Windows (Command Prompt):** `.venv\Scripts\activate.bat`
+- **macOS/Linux:** `source .venv/bin/activate`
+
+Install the common Python dependencies:
 
 ```bash
-cd <repository-name>
+python -m pip install -r requirements.txt
+jupyter lab
 ```
 
-Create a virtual environment:
+Open the notebook you're interested in and run cells in order. For notebooks that load CSV files using relative paths, set the notebook's working directory appropriately and confirm the referenced file is available. Some notebooks also require additional libraries not included in the baseline requirements.
 
-```bash
-python -m venv venv
-```
+## Notes on data and reproducibility
 
-Activate it on Windows:
+- Example datasets are distributed among the topic directories and `Projects/`.
+- Some notebooks contain saved cell outputs or environment-specific paths. Results may vary across package versions.
+- PDF learning material and Power BI reports are included as references. Please respect the rights and licenses of any third-party material before reusing or redistributing it.
+- Notebooks and data are provided for learning purposes; model performance and production-readiness are not guaranteed.
 
-```bash
-venv\Scripts\activate
-```
+See [the notebook and dataset guide](docs/NOTEBOOK_GUIDE.md) for navigation and working with the materials.
 
-Install dependencies if a `requirements.txt` file is available:
+## About the author
 
-```bash
-pip install -r requirements.txt
-```
+**Prajwal Purohit**  
+Data science and machine-learning learner building practical skills in exploratory data analysis, statistical methods, data preprocessing, predictive modeling, SQL and data visualization.
 
----
+[GitHub profile](https://github.com/prajwal-purohit)
 
-## 📌 Projects
-
-This repository will also contain practical projects and case studies applying the concepts learned throughout the Data Science journey.
-
-Projects may include:
-
-* Exploratory Data Analysis
-* Data Visualization
-* Machine Learning Prediction
-* Classification Problems
-* Clustering Problems
-* NLP & Sentiment Analysis
-* Time Series Forecasting
-* ML Model Deployment
-* Business Intelligence Dashboards
-
----
-
-## 📈 Progress
-
-* [x] Python Fundamentals
-* [x] Statistics Fundamentals
-* [ ] Data Science Fundamentals
-* [ ] Machine Learning Fundamentals
-* [ ] Advanced Machine Learning
-* [ ] Deep Learning
-* [ ] NLP
-* [ ] Big Data
-* [ ] Cloud & Deployment
-* [ ] Advanced Projects
-
----
-
-## 👨‍💻 Author
-
-**Prajwal Purohit**
-
-This repository represents my continuous learning and practical exploration of **Data Science, Machine Learning, and related technologies**.
-
----
-
-⭐ If you find this repository useful, consider giving it a **star**!
-
-**Keep Learning • Keep Building • Keep Growing 🚀**
+*DataMites is the learning-program context for these exercises. This is my personal repository and not an official DataMites project.*
