@@ -39,6 +39,14 @@ These are direct links to exercises **actually present** in the repository.
 
 These notebooks are learning artifacts, not production-deployed models. I do not claim benchmark accuracy or end-to-end reproducibility without running each example.
 
+## Related applied projects
+
+These separately maintained projects extend the learning portfolio into interactive demonstrations:
+
+- [HR Attrition](https://github.com/prajwal-purohit/HR-Attrition) — Random Forest and Gradient Boosting comparison, including the Random Forest notebook from this learning repository. [Live dashboard](https://prajwal-hr-attrition.vercel.app/).
+- [LoanLens](https://github.com/prajwal-purohit/Loan-Lens) — loan prediction project. [Live dashboard](https://prajwal-loanlens.vercel.app/).
+- [Sales Predictor](https://github.com/prajwal-purohit/Sales-Predictor) — advertising and sales regression analysis. [Live dashboard](https://prajwal-sales-predictor.vercel.app/).
+
 ## Repository structure
 
 ```text
@@ -115,4 +123,4 @@ See [Notebook Guide](docs/NOTEBOOK_GUIDE.md) for dataset links, navigation, and 
 **Prajwal Purohit**  
 Interested in data science, exploratory analysis, statistical reasoning, data preprocessing, machine learning, and business intelligence.
 
-[GitHub Profile](https://github.com/prajwal-purohit)
+[GitHub Profile](https://github.com/prajwal-purohit) · [Professional Portfolio](https://prajwalpurohit.vercel.app/)
